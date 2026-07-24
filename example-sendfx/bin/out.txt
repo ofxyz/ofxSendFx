@@ -1,0 +1,3 @@
+[warning] ofInit: MSYS2 has limited support for UTF-8. using English_Australia.1252
+[notice ] Initialing RtAudio with UNSPECIFIED API
+[notice ] EngineGLFW::setup(): Replaced the openFrameworks' GLFW event listeners by the imgui_impl_glfw ones. Multi-context support is enabled via OFXIMGUI_GLFW_FIX_MULTICONTEXT_SECONDARY_VP. For full multi-window support, define OFXIMGUI_GLFW_FIX_MULTICONTEXT_PRIMARY_VP=1.

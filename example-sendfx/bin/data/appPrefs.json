@@ -1,0 +1,25 @@
+{
+  "audioBufferSize": 512,
+  "audioInputDevice": "",
+  "audioOutputDevice": "",
+  "audioSampleRate": 44100,
+  "backgroundAuto": true,
+  "bgA": 255,
+  "bgB": 30,
+  "bgG": 30,
+  "bgR": 30,
+  "circleRes": 22,
+  "depthTest": false,
+  "hideAllUI": true,
+  "lineWidth": 1.0,
+  "logLevel": 1,
+  "rulerScale": 1.0,
+  "rulerUnit": 0,
+  "smoothLighting": true,
+  "targetFps": 60,
+  "vsync": true,
+  "windowVisibility": {
+    "ofxkit.window.preferences": false,
+    "ofxkit.window.send_fx_chain": true
+  }
+}

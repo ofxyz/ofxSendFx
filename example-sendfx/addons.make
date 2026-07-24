@@ -1,0 +1,16 @@
+ofxSendFx
+ofxMidiverb
+ofxPDSP
+ofxOsc
+ofxAudioFile
+ofxMidi
+ofxMidiKit
+ofx303
+ofxTriggerMachine
+ofxKit
+ofxImGui
+ofxImGuiStyle
+ofxImGuiNodeEditor
+ofxEnTT
+ofxEnTTKit
+ofxEnTTInspector

@@ -1,0 +1,42 @@
+{
+  "audioBufferSize": 512,
+  "audioInputDevice": "",
+  "audioOutputDevice": "",
+  "audioSampleRate": 44100,
+  "backgroundAuto": true,
+  "bgA": 255,
+  "bgB": 24,
+  "bgG": 18,
+  "bgR": 18,
+  "circleRes": 22,
+  "currentWorkspace": "",
+  "depthTest": false,
+  "hideAllUI": true,
+  "lineWidth": 1.0,
+  "logLevel": 1,
+  "rulerScale": 1.0,
+  "rulerUnit": 0,
+  "sendfxExample": {
+    "midiChannel": 14,
+    "modAttackMs": 33.15999984741211,
+    "modDepth": 0.48100000619888306,
+    "modHysteresis": 0.012000000104308128,
+    "modLfoHz": 3.753000020980835,
+    "modManual": 0.5,
+    "modReleaseMs": 398.18798828125,
+    "modSource": 3,
+    "modTarget": 3,
+    "modThreshold": 0.014999999664723873,
+    "noteGenerator": 2,
+    "triggerTrack": 2,
+    "wetMix": 0.5
+  },
+  "smoothLighting": true,
+  "targetFps": 60,
+  "vsync": true,
+  "windowVisibility": {
+    "ofxkit.window.preferences": false,
+    "ofxkit.window.send_fx_chain": true
+  },
+  "workspaces": []
+}

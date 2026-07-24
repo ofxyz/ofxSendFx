@@ -1,0 +1,6 @@
+ofxSoundObjects
+ofxAudioFile
+ofxGui
+ofxSendFx
+ofxSendFxSoundObjects
+ofxMidiverb
